@@ -149,8 +149,8 @@ def draw(collection, theme):
 
     # Totals per weekday, bottom left
     weekdays = [0] * 7
-    for _, _, when, count in days:
-        weekdays[when.weekday()] += count
+    for _, _, current, count in days:
+        weekdays[current.weekday()] += count
     rhythm = text(56, 468, "Contributions par jour", 20, INK, 600)
     for i, value in enumerate(weekdays):
         y = 502 + i * 28
