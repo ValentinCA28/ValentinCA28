@@ -30,6 +30,12 @@ jobs:
           # Boucle avec pause : montée 6s -> hold 2s en haut -> reset (cycle 8s)
           python3 .github/scripts/animate_hold.py "$f"
 
+      - name: Refresh the contribution figures in the README
+        env:
+          USERNAME: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 .github/scripts/update_stats.py
+
       - name: Commit & Push
         run: |
           git config user.name  "github-actions[bot]"
