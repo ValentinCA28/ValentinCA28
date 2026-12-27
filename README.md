@@ -1,67 +1,56 @@
 <!-- ====================== HEADER ====================== -->
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:F97316,100:FACC15&height=200&section=header&text=Valentin%20Planchon&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=D%C3%A9veloppeur%20web%20%C2%B7%20Data%20Analyst%20%C2%B7%20Co-fondateur%20de%20Huva%20Tech&descSize=16&descAlignY=58&descColor=ffffff)
+<h1>Valentin Planchon</h1>
 
-<a href="https://valentin-planchon.com"><img src="https://img.shields.io/badge/Portfolio-valentin--planchon.com-2563EB?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-<a href="https://huva-tech.com"><img src="https://img.shields.io/badge/🚀_Huva_Tech-Studio_de_dev-F97316?style=for-the-badge&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/valentin-planchon-50804114a"><img src="https://img.shields.io/badge/LinkedIn-Valentin_Planchon-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:valentin.planchon@yahoo.fr"><img src="https://img.shields.io/badge/Contact-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+Développeur web · Data Analyst · Co-fondateur de Huva Tech
+
+<a href="https://valentin-planchon.com"><img src="assets/button-portfolio.svg" alt="Portfolio"/></a>
+<a href="https://huva-tech.com"><img src="assets/button-huva-tech.svg" alt="Huva Tech"/></a>
+<a href="https://www.linkedin.com/in/valentin-planchon-50804114a"><img src="assets/button-linkedin.svg" alt="LinkedIn"/></a>
+<a href="mailto:valentin.planchon@yahoo.fr"><img src="assets/button-contact.svg" alt="Email"/></a>
 
 </div>
 
-![divider](https://capsule-render.vercel.app/api?type=rect&color=0:06B6D4,50:F97316,100:FACC15&height=3)
+<img src="assets/divider.svg" width="100%" height="3" alt=""/>
 
 ### 👋 À propos
 
 Co-fondateur de **[Huva Tech](https://huva-tech.com)**, un studio de dev où je conçois sites & applications sur mesure.
 Développeur web **full-stack** (React, Node, TypeScript) formé à **Holberton School**, doublé d'un profil **Data Analyst** — pour être autonome de bout en bout, de la donnée brute jusqu'à l'app qui l'exploite.
 
-- 🌍 Lucinges, Haute-Savoie
-- 🚀 Studio de dev → **[huva-tech.com](https://huva-tech.com)**
-- 🧑‍💻 Portfolio → **[valentin-planchon.com](https://valentin-planchon.com)**
-- 💬 IA · Web3 · automation · outils dev
+Je construis aussi mon propre écosystème d'IA : une application, un agent de code et le serveur qui les fait tourner.
 
 ### 🛠️ Stack
 
 <div align="center">
 
-[![Skills](https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,tailwind,c,py,postgres,supabase,git&theme=dark&perline=10)](https://skillicons.dev)
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" height="48" alt="Pandas"/>&nbsp;&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" height="48" alt="scikit-learn"/>&nbsp;&nbsp;
-<img src="https://raw.githubusercontent.com/gilbarbara/logos/master/logos/microsoft-power-bi.svg" height="48" alt="Power BI"/>
+<img src="assets/stack-web.svg" alt="Développement web : TypeScript, React, Next.js, Node.js"/>
+<img src="assets/stack-data.svg" alt="Données : Python, PostgreSQL, Supabase, Power BI"/>
 
 </div>
 
-![divider](https://capsule-render.vercel.app/api?type=rect&color=0:06B6D4,50:F97316,100:FACC15&height=3)
+<img src="assets/divider.svg" width="100%" height="3" alt=""/>
 
-### 🚀 Projet phare — l'écosystème CauxVoiturage
+### 🚀 Projets
 
-Mon projet principal chez **Huva Tech** : une solution de covoiturage locale complète, de l'app terrain jusqu'au poste de pilotage. Conçu et développé de A à Z.
+<div align="center">
 
-**🚗 CauxVoiturage — application mobile**
+**Écosystème luqs**
+<br>
+Une application, un agent de code et un serveur d'IA, conçus pour travailler ensemble.
 
-L'app pour les usagers du covoiturage du quotidien :
+<a href="https://valentin-planchon.com/projets/colosseus"><img src="projects/luqs.webp" width="95%" alt="Animation 3D : une demande part de l'application Luqs Bot, le serveur Colosseus charge le modèle, puis l'agent luqs-code écrit, corrige et rend un jeu Snake"/></a>
 
-- **🧠 Moteur de matching** — mise en relation trajets ↔ passagers avec **score de pertinence (0–1)** : correspondance origine/destination, fenêtre horaire flexible, prise en charge des trajets **ponctuels et pendulaires** (récurrents multi-jours) avec projection sur chaque occurrence et contrôle des places disponibles
-- **Conducteurs** — trajets ponctuels ou récurrents (jours d'activité, aller-retour automatique, exceptions, suspension), validation des réservations
-- **Passagers** — recherche filtrée, carte interactive, demandes de réservation, vue calendrier des trajets
-- **Sous le capot** — auth Supabase + CAPTCHA Cloudflare Turnstile, géolocalisation temps réel, stockage chiffré des tokens, i18n, iOS & Android
+**Cauxvoiturage**
+<br>
+Le covoiturage de la ville de Caux, en Suisse : une application pour les usagers, une interface web pour la gérer.
 
-**🖥️ CauxWeb — back-office de gestion**
+<a href="https://valentin-planchon.com/projets/cauxvoiturage"><img src="projects/cauxvoiturage.webp" width="95%" alt="Animation 3D : un compte est créé dans l'application, validé depuis l'interface web, puis dix trajets sont acceptés en une fois et une notification part"/></a>
 
-Le poste de commande de tout l'écosystème — un tableau de bord d'administration complet :
+</div>
 
-- Gestion des **utilisateurs**, modération des inscriptions et **codes d'invitation**
-- **Points de rencontre**, calendrier et **alertes**
-- Annuaire **artisans**, **catégories de services**, **tourisme** et **manifestations** locales
-
-> Deux briques d'un même produit, du mobile terrain au back-office web.
-
-[![Huva Tech](https://img.shields.io/badge/Développé_chez-huva--tech.com-F97316?style=flat&logoColor=white)](https://huva-tech.com)
-
-![divider](https://capsule-render.vercel.app/api?type=rect&color=0:06B6D4,50:F97316,100:FACC15&height=3)
+<img src="assets/divider.svg" width="100%" height="3" alt=""/>
 
 ### 🎓 Formations
 
@@ -87,7 +76,7 @@ Le poste de commande de tout l'écosystème — un tableau de bord d'administrat
 
 </details>
 
-![divider](https://capsule-render.vercel.app/api?type=rect&color=0:06B6D4,50:F97316,100:FACC15&height=3)
+<img src="assets/divider.svg" width="100%" height="3" alt=""/>
 
 ### 📊 GitHub
 
@@ -98,5 +87,3 @@ Le poste de commande de tout l'écosystème — un tableau de bord d'administrat
 
 
 </div>
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:FACC15,50:F97316,100:06B6D4&height=120&section=footer)
